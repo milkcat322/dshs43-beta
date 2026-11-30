@@ -97,8 +97,8 @@ function openOtherCohort() {
   if (sb) forgetPush();   // 이 기기로 다른 기수 학생의 알림이 오지 않게
   closeStudy();
   openSheet("43기 사이트예요", `
-    <div class="asg-body">dshs43.app 은 대전과학고 <b>43기</b> 학생용 사이트예요. ${esc(me.name)}님(학번 ${esc(me.student_id)})은 42기 사이트를 써 주세요.</div>
-    <a class="study-submit" href="${esc(COHORT_OTHER_URL)}" style="display:block;text-align:center;text-decoration:none">dshs42.app 열기</a>
+    <div class="asg-body">여기는 대전과학고 <b>43기</b> 학생용 화면이에요. ${esc(me.name)}님(학번 ${esc(me.student_id)})은 42기 사이트를 써 주세요.</div>
+    <a class="study-submit" href="${esc(COHORT_OTHER_URL)}" style="display:block;text-align:center;text-decoration:none">42기 사이트 열기</a>
     <button class="study-submit ghost" id="ocLogout">이 사이트에서 로그아웃</button>`);
   $("ocLogout").onclick = () => { closeModal(); logout(); };
 }
